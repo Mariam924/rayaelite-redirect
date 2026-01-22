@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raya Elite</title>
+    <script>
+        (function() {
+            var userAgent = navigator.userAgent || navigator.vendor || window.opera;
+            var isAndroid = /android/i.test(userAgent);
+            var isIOS = /iPad|iPhone|iPod/.test(userAgent) && !window.MSStream;
+
+            // Definition of Target URLs
+            var androidUrl = "https://play.google.com/store/apps/details?id=com.rayaelite.B2E&hl=en";
+            var iosUrl = "https://apps.apple.com/eg/app/raya-elite/id6738885879";
+            var desktopUrl = "https://play.google.com/store/apps/details?id=com.rayaelite.B2E&hl=en";
+
+            if (isAndroid) {
+                window.location.replace(androidUrl);
+            } else if (isIOS) {
+                window.location.replace(iosUrl);
+            } else {
+                window.location.replace(desktopUrl);
+            }
+        })();
+    </script>
+</head>
+<body>
+    <p>Redirecting to the store...</p>
+</body>
+</html>
